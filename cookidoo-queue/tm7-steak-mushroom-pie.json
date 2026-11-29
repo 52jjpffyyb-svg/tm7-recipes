@@ -1,0 +1,199 @@
+{
+  "name": "TM7 Steak and Mushroom Pie",
+  "ingredients": [
+    "600 g sirloin steak",
+    "250 g chestnut mushrooms",
+    "150 g onion",
+    "2 cloves garlic",
+    "25 g butter",
+    "15 g olive oil",
+    "20 g plain flour",
+    "300 g hot water",
+    "30 g Bisto Best beef gravy granules",
+    "15 g Worcestershire sauce",
+    "15 g tomato purée",
+    "½ tsp dried thyme",
+    "½ tsp black pepper",
+    "1 pack ready-rolled shortcrust pastry",
+    "1 pack ready-rolled puff pastry",
+    "1 egg"
+  ],
+  "prepTime": 600,
+  "totalTime": 5400,
+  "yield": {
+    "value": 6,
+    "unitText": "portion"
+  },
+  "steps": [
+    {
+      "text": "Cut 600 g sirloin steak into 3 cm chunks and quarter 250 g chestnut mushrooms.",
+      "ingredientLinks": [
+        {
+          "match": "600 g sirloin steak",
+          "ingredientIndex": 0
+        },
+        {
+          "match": "250 g chestnut mushrooms",
+          "ingredientIndex": 1
+        }
+      ]
+    },
+    {
+      "text": "Add 150 g onion and 2 cloves garlic. Chop 5 sec / speed 5. Scrape down.",
+      "ingredientLinks": [
+        {
+          "match": "150 g onion",
+          "ingredientIndex": 2
+        },
+        {
+          "match": "2 cloves garlic",
+          "ingredientIndex": 3
+        }
+      ],
+      "actions": [
+        {
+          "match": "5 sec / speed 5",
+          "time": 5,
+          "speed": 5
+        }
+      ]
+    },
+    {
+      "text": "Add 25 g butter and 15 g olive oil. Sauté 5 min / 120°C / speed 1.",
+      "ingredientLinks": [
+        {
+          "match": "25 g butter",
+          "ingredientIndex": 4
+        },
+        {
+          "match": "15 g olive oil",
+          "ingredientIndex": 5
+        }
+      ],
+      "actions": [
+        {
+          "match": "5 min / 120°C / speed 1",
+          "time": 300,
+          "temperature": 120,
+          "speed": 1
+        }
+      ]
+    },
+    {
+      "text": "Add the steak. Cook 5 min / 120°C / reverse / spoon speed.",
+      "ingredientLinks": [],
+      "actions": [
+        {
+          "match": "5 min / 120°C / reverse / spoon speed",
+          "time": 300,
+          "temperature": 120,
+          "speed": 0.5,
+          "direction": "CCW"
+        }
+      ]
+    },
+    {
+      "text": "Add the mushrooms. Cook 4 min / 120°C / reverse / spoon speed.",
+      "ingredientLinks": [],
+      "actions": [
+        {
+          "match": "4 min / 120°C / reverse / spoon speed",
+          "time": 240,
+          "temperature": 120,
+          "speed": 0.5,
+          "direction": "CCW"
+        }
+      ]
+    },
+    {
+      "text": "Add 20 g plain flour and 15 g tomato purée. Cook 2 min / 100°C / reverse / spoon speed.",
+      "ingredientLinks": [
+        {
+          "match": "20 g plain flour",
+          "ingredientIndex": 6
+        },
+        {
+          "match": "15 g tomato purée",
+          "ingredientIndex": 10
+        }
+      ],
+      "actions": [
+        {
+          "match": "2 min / 100°C / reverse / spoon speed",
+          "time": 120,
+          "temperature": 100,
+          "speed": 0.5,
+          "direction": "CCW"
+        }
+      ]
+    },
+    {
+      "text": "Dissolve 30 g Bisto Best beef gravy granules in 300 g hot water. Add with 15 g Worcestershire sauce, ½ tsp dried thyme and ½ tsp black pepper.",
+      "ingredientLinks": [
+        {
+          "match": "30 g Bisto Best beef gravy granules",
+          "ingredientIndex": 8
+        },
+        {
+          "match": "300 g hot water",
+          "ingredientIndex": 7
+        },
+        {
+          "match": "15 g Worcestershire sauce",
+          "ingredientIndex": 9
+        },
+        {
+          "match": "½ tsp dried thyme",
+          "ingredientIndex": 11
+        },
+        {
+          "match": "½ tsp black pepper",
+          "ingredientIndex": 12
+        }
+      ]
+    },
+    {
+      "text": "Cook 10 min / 100°C / reverse / spoon speed. Use the TM7 lid without measuring cup, following manufacturer guidance for steam release.",
+      "ingredientLinks": [],
+      "actions": [
+        {
+          "match": "10 min / 100°C / reverse / spoon speed",
+          "time": 600,
+          "temperature": 100,
+          "speed": 0.5,
+          "direction": "CCW"
+        }
+      ]
+    },
+    {
+      "text": "If gravy is too thin, cook a further 3–5 min / Varoma / reverse / spoon speed. Transfer filling to a dish and cool promptly.",
+      "ingredientLinks": []
+    },
+    {
+      "text": "Preheat oven to 200°C fan. Line a pie dish with 1 pack ready-rolled shortcrust pastry. Blind bake 15 minutes, remove baking beans and bake another 5 minutes.",
+      "ingredientLinks": [
+        {
+          "match": "1 pack ready-rolled shortcrust pastry",
+          "ingredientIndex": 13
+        }
+      ]
+    },
+    {
+      "text": "Add cooled filling. Cover with 1 pack ready-rolled puff pastry, seal edges, brush with 1 egg (beaten) and make a steam hole.",
+      "ingredientLinks": [
+        {
+          "match": "1 pack ready-rolled puff pastry",
+          "ingredientIndex": 14
+        },
+        {
+          "match": "1 egg",
+          "ingredientIndex": 15
+        }
+      ]
+    },
+    {
+      "text": "Bake 25–30 minutes until golden and piping hot throughout.",
+      "ingredientLinks": []
+    }
+  ]
+}
