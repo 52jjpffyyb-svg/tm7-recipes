@@ -1,0 +1,218 @@
+{
+  "name": "TM7 Creamy Tuna Pasta Bake",
+  "ingredients": [
+    "400 g penne or fusilli pasta",
+    "3 x 145 g tins tuna, drained",
+    "200 g sweetcorn, drained",
+    "120 g red onion, quartered",
+    "1 red pepper, quartered",
+    "1 yellow pepper, quartered",
+    "2 garlic cloves",
+    "20 g olive oil",
+    "600 g milk",
+    "100 g double cream",
+    "50 g plain flour",
+    "50 g butter",
+    "300 g mature cheddar",
+    "1 tsp Dijon mustard",
+    "½ tsp salt",
+    "½ tsp black pepper",
+    "1 tsp dried parsley",
+    "25 g breadcrumbs (optional)"
+  ],
+  "prepTime": 600,
+  "totalTime": 2400,
+  "yield": {
+    "value": 6,
+    "unitText": "portion"
+  },
+  "steps": [
+    {
+      "text": "Preheat oven to 200°C conventional or 180°C fan.",
+      "ingredientLinks": []
+    },
+    {
+      "text": "Add 300 g mature cheddar. Grate 10 sec / speed 7. Transfer to a bowl.",
+      "ingredientLinks": [
+        {
+          "match": "300 g mature cheddar",
+          "ingredientIndex": 12
+        }
+      ],
+      "actions": [
+        {
+          "match": "10 sec / speed 7",
+          "time": 10,
+          "speed": 7
+        }
+      ]
+    },
+    {
+      "text": "Add 120 g red onion and 2 garlic cloves. Chop 5 sec / speed 5. Scrape down.",
+      "ingredientLinks": [
+        {
+          "match": "120 g red onion",
+          "ingredientIndex": 3
+        },
+        {
+          "match": "2 garlic cloves",
+          "ingredientIndex": 6
+        }
+      ],
+      "actions": [
+        {
+          "match": "5 sec / speed 5",
+          "time": 5,
+          "speed": 5
+        }
+      ]
+    },
+    {
+      "text": "Add 1 red pepper and 1 yellow pepper, quartered. Chop 3 sec / speed 4.",
+      "ingredientLinks": [
+        {
+          "match": "1 red pepper",
+          "ingredientIndex": 4
+        },
+        {
+          "match": "1 yellow pepper",
+          "ingredientIndex": 5
+        }
+      ],
+      "actions": [
+        {
+          "match": "3 sec / speed 4",
+          "time": 3,
+          "speed": 4
+        }
+      ]
+    },
+    {
+      "text": "Add 20 g olive oil. Sauté 5 min / 120°C / reverse / speed 1.",
+      "ingredientLinks": [
+        {
+          "match": "20 g olive oil",
+          "ingredientIndex": 7
+        }
+      ],
+      "actions": [
+        {
+          "match": "5 min / 120°C / reverse / speed 1",
+          "time": 300,
+          "speed": 1,
+          "temperature": 120,
+          "direction": "CCW"
+        }
+      ]
+    },
+    {
+      "text": "Transfer vegetables to a separate bowl.",
+      "ingredientLinks": []
+    },
+    {
+      "text": "Add 50 g butter, 50 g plain flour, 600 g milk, 100 g double cream, 1 tsp Dijon mustard, ½ tsp salt, ½ tsp black pepper and 1 tsp dried parsley. Cook 10 min / 90°C / speed 4.",
+      "ingredientLinks": [
+        {
+          "match": "600 g milk",
+          "ingredientIndex": 8
+        },
+        {
+          "match": "100 g double cream",
+          "ingredientIndex": 9
+        },
+        {
+          "match": "50 g plain flour",
+          "ingredientIndex": 10
+        },
+        {
+          "match": "50 g butter",
+          "ingredientIndex": 11
+        },
+        {
+          "match": "1 tsp Dijon mustard",
+          "ingredientIndex": 13
+        },
+        {
+          "match": "½ tsp salt",
+          "ingredientIndex": 14
+        },
+        {
+          "match": "½ tsp black pepper",
+          "ingredientIndex": 15
+        },
+        {
+          "match": "1 tsp dried parsley",
+          "ingredientIndex": 16
+        }
+      ],
+      "actions": [
+        {
+          "match": "10 min / 90°C / speed 4",
+          "time": 600,
+          "speed": 4,
+          "temperature": 90
+        }
+      ]
+    },
+    {
+      "text": "Add 200 g of the reserved grated cheddar. Mix 1 min / 80°C / speed 3.",
+      "ingredientLinks": [],
+      "actions": [
+        {
+          "match": "1 min / 80°C / speed 3",
+          "time": 60,
+          "speed": 3,
+          "temperature": 80
+        }
+      ]
+    },
+    {
+      "text": "Add cooked vegetables and 200 g sweetcorn. Mix 30 sec / reverse / speed 1.",
+      "ingredientLinks": [
+        {
+          "match": "200 g sweetcorn",
+          "ingredientIndex": 2
+        }
+      ],
+      "actions": [
+        {
+          "match": "30 sec / reverse / speed 1",
+          "time": 30,
+          "speed": 1,
+          "direction": "CCW"
+        }
+      ]
+    },
+    {
+      "text": "Whilst making the sauce, boil 400 g penne or fusilli pasta in a saucepan for 2 minutes less than packet instructions. Drain and transfer to a large ovenproof dish.",
+      "ingredientLinks": [
+        {
+          "match": "400 g penne or fusilli pasta",
+          "ingredientIndex": 0
+        }
+      ]
+    },
+    {
+      "text": "Add 3 x 145 g tins tuna, drained, breaking into chunky flakes. Pour over the sauce and gently stir.",
+      "ingredientLinks": [
+        {
+          "match": "3 x 145 g tins tuna",
+          "ingredientIndex": 1
+        }
+      ]
+    },
+    {
+      "text": "Top with remaining 100 g grated cheddar and 25 g breadcrumbs (optional).",
+      "ingredientLinks": [
+        {
+          "match": "25 g breadcrumbs (optional)",
+          "ingredientIndex": 17
+        }
+      ]
+    },
+    {
+      "text": "Bake 20–25 minutes at 180°C fan until golden and bubbling. Rest 5 minutes before serving.",
+      "ingredientLinks": []
+    }
+  ]
+}
