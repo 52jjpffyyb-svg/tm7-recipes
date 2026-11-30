@@ -1,29 +1,29 @@
 {
   "name": "TM7 Creamy Tuna Pasta Bake",
   "ingredients": [
-    "400 g penne or fusilli pasta",
-    "3 x 145 g tins tuna, drained",
-    "200 g sweetcorn, drained",
-    "120 g red onion, quartered",
-    "1 red pepper, quartered",
-    "1 yellow pepper, quartered",
-    "2 garlic cloves",
-    "20 g olive oil",
-    "600 g milk",
-    "100 g double cream",
-    "50 g plain flour",
-    "50 g butter",
-    "300 g mature cheddar",
-    "1 tsp Dijon mustard",
-    "½ tsp salt",
-    "½ tsp black pepper",
-    "1 tsp dried parsley",
-    "25 g breadcrumbs (optional)"
+    "200 g penne or fusilli pasta",
+    "1½ x 145 g tins tuna, drained",
+    "100 g sweetcorn, drained",
+    "60 g red onion, quartered",
+    "½ red pepper, quartered",
+    "½ yellow pepper, quartered",
+    "1 garlic clove",
+    "10 g olive oil",
+    "300 g milk",
+    "50 g double cream",
+    "25 g plain flour",
+    "25 g butter",
+    "150 g mature cheddar",
+    "½ tsp Dijon mustard",
+    "¼ tsp salt",
+    "¼ tsp black pepper",
+    "½ tsp dried parsley",
+    "12 g breadcrumbs (optional)"
   ],
   "prepTime": 600,
   "totalTime": 2400,
   "yield": {
-    "value": 6,
+    "value": 3,
     "unitText": "portion"
   },
   "steps": [
@@ -32,10 +32,10 @@
       "ingredientLinks": []
     },
     {
-      "text": "Add 300 g mature cheddar. Grate 10 sec / speed 7. Transfer to a bowl.",
+      "text": "Add 150 g mature cheddar. Grate 10 sec / speed 7. Transfer to a bowl.",
       "ingredientLinks": [
         {
-          "match": "300 g mature cheddar",
+          "match": "150 g mature cheddar",
           "ingredientIndex": 12
         }
       ],
@@ -48,14 +48,14 @@
       ]
     },
     {
-      "text": "Add 120 g red onion and 2 garlic cloves. Chop 5 sec / speed 5. Scrape down.",
+      "text": "Add 60 g red onion and 1 garlic clove. Chop 5 sec / speed 5. Scrape down.",
       "ingredientLinks": [
         {
-          "match": "120 g red onion",
+          "match": "60 g red onion",
           "ingredientIndex": 3
         },
         {
-          "match": "2 garlic cloves",
+          "match": "1 garlic clove",
           "ingredientIndex": 6
         }
       ],
@@ -68,14 +68,14 @@
       ]
     },
     {
-      "text": "Add 1 red pepper and 1 yellow pepper, quartered. Chop 3 sec / speed 4.",
+      "text": "Add ½ red pepper and ½ yellow pepper, quartered. Chop 3 sec / speed 4.",
       "ingredientLinks": [
         {
-          "match": "1 red pepper",
+          "match": "½ red pepper",
           "ingredientIndex": 4
         },
         {
-          "match": "1 yellow pepper",
+          "match": "½ yellow pepper",
           "ingredientIndex": 5
         }
       ],
@@ -88,10 +88,10 @@
       ]
     },
     {
-      "text": "Add 20 g olive oil. Sauté 5 min / 120°C / reverse / speed 1.",
+      "text": "Add 10 g olive oil. Sauté 5 min / 120°C / reverse / speed 1.",
       "ingredientLinks": [
         {
-          "match": "20 g olive oil",
+          "match": "10 g olive oil",
           "ingredientIndex": 7
         }
       ],
@@ -110,52 +110,52 @@
       "ingredientLinks": []
     },
     {
-      "text": "Add 50 g butter, 50 g plain flour, 600 g milk, 100 g double cream, 1 tsp Dijon mustard, ½ tsp salt, ½ tsp black pepper and 1 tsp dried parsley. Cook 10 min / 90°C / speed 4.",
+      "text": "Add 25 g butter, 25 g plain flour, 300 g milk, 50 g double cream, ½ tsp Dijon mustard, ¼ tsp salt, ¼ tsp black pepper and ½ tsp dried parsley. Cook 8 min / 90°C / speed 4.",
       "ingredientLinks": [
         {
-          "match": "600 g milk",
+          "match": "300 g milk",
           "ingredientIndex": 8
         },
         {
-          "match": "100 g double cream",
+          "match": "50 g double cream",
           "ingredientIndex": 9
         },
         {
-          "match": "50 g plain flour",
+          "match": "25 g plain flour",
           "ingredientIndex": 10
         },
         {
-          "match": "50 g butter",
+          "match": "25 g butter",
           "ingredientIndex": 11
         },
         {
-          "match": "1 tsp Dijon mustard",
+          "match": "½ tsp Dijon mustard",
           "ingredientIndex": 13
         },
         {
-          "match": "½ tsp salt",
+          "match": "¼ tsp salt",
           "ingredientIndex": 14
         },
         {
-          "match": "½ tsp black pepper",
+          "match": "¼ tsp black pepper",
           "ingredientIndex": 15
         },
         {
-          "match": "1 tsp dried parsley",
+          "match": "½ tsp dried parsley",
           "ingredientIndex": 16
         }
       ],
       "actions": [
         {
-          "match": "10 min / 90°C / speed 4",
-          "time": 600,
+          "match": "8 min / 90°C / speed 4",
+          "time": 480,
           "speed": 4,
           "temperature": 90
         }
       ]
     },
     {
-      "text": "Add 200 g of the reserved grated cheddar. Mix 1 min / 80°C / speed 3.",
+      "text": "Add 100 g of the reserved grated cheddar. Mix 1 min / 80°C / speed 3.",
       "ingredientLinks": [],
       "actions": [
         {
@@ -167,10 +167,10 @@
       ]
     },
     {
-      "text": "Add cooked vegetables and 200 g sweetcorn. Mix 30 sec / reverse / speed 1.",
+      "text": "Add cooked vegetables and 100 g sweetcorn. Mix 30 sec / reverse / speed 1.",
       "ingredientLinks": [
         {
-          "match": "200 g sweetcorn",
+          "match": "100 g sweetcorn",
           "ingredientIndex": 2
         }
       ],
@@ -184,28 +184,28 @@
       ]
     },
     {
-      "text": "Whilst making the sauce, boil 400 g penne or fusilli pasta in a saucepan for 2 minutes less than packet instructions. Drain and transfer to a large ovenproof dish.",
+      "text": "Whilst making the sauce, boil 200 g penne or fusilli pasta in a saucepan for 2 minutes less than packet instructions. Drain and transfer to a large ovenproof dish.",
       "ingredientLinks": [
         {
-          "match": "400 g penne or fusilli pasta",
+          "match": "200 g penne or fusilli pasta",
           "ingredientIndex": 0
         }
       ]
     },
     {
-      "text": "Add 3 x 145 g tins tuna, drained, breaking into chunky flakes. Pour over the sauce and gently stir.",
+      "text": "Add 1½ x 145 g tins tuna, drained, breaking into chunky flakes. Pour over the sauce and gently stir.",
       "ingredientLinks": [
         {
-          "match": "3 x 145 g tins tuna",
+          "match": "1½ x 145 g tins tuna",
           "ingredientIndex": 1
         }
       ]
     },
     {
-      "text": "Top with remaining 100 g grated cheddar and 25 g breadcrumbs (optional).",
+      "text": "Top with remaining 50 g grated cheddar and 12 g breadcrumbs (optional).",
       "ingredientLinks": [
         {
-          "match": "25 g breadcrumbs (optional)",
+          "match": "12 g breadcrumbs (optional)",
           "ingredientIndex": 17
         }
       ]
