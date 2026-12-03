@@ -1,0 +1,75 @@
+{
+  "name": "TM7 Bacon & Onion Suet Pudding",
+  "yield": {
+    "value": 4,
+    "unitText": "portion"
+  },
+  "prepTime": 1200,
+  "totalTime": 12300,
+  "ingredients": [
+    "250 g self-raising flour, plus extra for dusting",
+    "125 g beef suet (Atora)",
+    "140 g cold water, plus a little extra if needed",
+    "250 g thick-cut smoked back bacon, chopped into bite-sized pieces",
+    "200 g onion, peeled and quartered",
+    "10 g butter",
+    "Freshly ground black pepper, to taste",
+    "½ tsp dried sage (optional)",
+    "1500 g water for steaming, plus more for topping up"
+  ],
+  "steps": [
+    {
+      "text": "Put the onion in the mixing bowl and chop 5 sec / speed 5. Scrape down the sides.",
+      "actions": [
+        {
+          "match": "5 sec / speed 5",
+          "time": 5,
+          "speed": "5"
+        }
+      ]
+    },
+    {
+      "text": "Add the butter and soften 8 min / 120°C / reverse / speed 1. Tip onto a plate to cool.",
+      "actions": [
+        {
+          "match": "8 min / 120°C / reverse / speed 1",
+          "time": 480,
+          "temperature": 120,
+          "speed": "1",
+          "direction": "CCW"
+        }
+      ]
+    },
+    {
+      "text": "Put the self-raising flour, suet and 140 g cold water into the clean mixing bowl. Mix 12 sec / speed 4. Squeeze a little dough between your fingers. If it will not hold together, add extra cold water 5 g at a time. Bring together by hand and roll out to roughly 30 × 24 cm on a floured surface.",
+      "actions": [
+        {
+          "match": "12 sec / speed 4",
+          "time": 12,
+          "speed": "4"
+        }
+      ]
+    },
+    {
+      "text": "Spread the cooled onion and chopped bacon over the dough, leaving a 2 cm border. Season with black pepper and add the sage if using. Starting at one of the 24 cm edges, roll it up like a Swiss roll and pinch the seam closed."
+    },
+    {
+      "text": "Dampen and wring out a clean, food-safe cheesecloth. Dust it with flour, wrap it loosely around the roll to allow for expansion, and tie both ends with kitchen string."
+    },
+    {
+      "text": "Pour 1500 g water into the clean mixing bowl. Put the wrapped roll seam-side down in the Varoma dish, leaving steam holes uncovered and making sure the lid closes fully. If the roll does not fit, use a lidded hob steamer instead, checking and replenishing its water during the 3-hour steam."
+    },
+    {
+      "text": "Select Steaming mode manually and steam for 60 minutes. Stop the machine, lift the Varoma lid away from your face and use oven gloves to move the Varoma as needed. Carefully top the mixing bowl back up to the 1.5 L mark."
+    },
+    {
+      "text": "Replace the Varoma and steam for another 60 minutes. Top the water back up to 1.5 L again, then steam for a final 60 minutes."
+    },
+    {
+      "text": "Check that the centre reaches 75°C for 30 seconds and that the pastry is set rather than doughy. If it needs longer, keep steaming and recheck, keeping enough water in the bowl. Rest for 5 minutes, then unwrap and slice thickly."
+    },
+    {
+      "text": "Serve with ready-made mash, garden peas and onion gravy."
+    }
+  ]
+}
