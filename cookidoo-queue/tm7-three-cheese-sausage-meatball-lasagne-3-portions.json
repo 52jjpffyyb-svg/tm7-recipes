@@ -1,0 +1,122 @@
+{
+  "name": "TM7 Three-Cheese Sausage Meatball Lasagne (Serves 3)",
+  "yield": {
+    "value": 3,
+    "unitText": "portion"
+  },
+  "prepTime": 900,
+  "totalTime": 5400,
+  "ingredients": [
+    "375 g plain pork sausage meat (not sausages)",
+    "20 g olive oil, divided",
+    "125 g onion, peeled weight",
+    "2 garlic cloves",
+    "1 tsp fennel seeds, lightly crushed",
+    "1 tsp dried oregano",
+    "250 g passata",
+    "200 g chopped tomatoes",
+    "5 g sugar (optional)",
+    "500 g whole milk",
+    "50 g butter",
+    "50 g plain flour",
+    "1 pinch ground nutmeg",
+    "Ground black pepper, to taste",
+    "125 g dried lasagne sheets",
+    "50 g baby spinach",
+    "5 g fresh basil",
+    "25 g Parmesan",
+    "25 g mature cheddar",
+    "75 g mozzarella, drained weight"
+  ],
+  "steps": [
+    {
+      "text": "Put the Parmesan and cheddar in the clean, dry mixing bowl and grate 8 sec / speed 8. Transfer to a bowl. Preheat the oven to 170°C fan and have a deep baking dish about 20 × 22 cm ready.",
+      "actions": [
+        {
+          "match": "8 sec / speed 8",
+          "time": 8,
+          "speed": "8"
+        }
+      ]
+    },
+    {
+      "text": "Peel and quarter the onion and peel the garlic. Add both to the mixing bowl and chop 5 sec / speed 5. Scrape down the sides.",
+      "actions": [
+        {
+          "match": "5 sec / speed 5",
+          "time": 5,
+          "speed": "5"
+        }
+      ]
+    },
+    {
+      "text": "Add 10 g olive oil and cook 6 min / 120°C / speed 1.",
+      "actions": [
+        {
+          "match": "6 min / 120°C / speed 1",
+          "time": 360,
+          "speed": "1",
+          "temperature": 120
+        }
+      ]
+    },
+    {
+      "text": "Add the crushed fennel and oregano and cook 1 min / 120°C / speed 1.",
+      "actions": [
+        {
+          "match": "1 min / 120°C / speed 1",
+          "time": 60,
+          "speed": "1",
+          "temperature": 120
+        }
+      ]
+    },
+    {
+      "text": "Add the passata, chopped tomatoes and optional sugar. Cook 20 min / 100°C / speed 1. While the sauce cooks, brown the meatballs as described in the next step. Transfer the finished sauce to a large bowl.",
+      "actions": [
+        {
+          "match": "20 min / 100°C / speed 1",
+          "time": 1200,
+          "speed": "1",
+          "temperature": 100
+        }
+      ]
+    },
+    {
+      "text": "With damp hands, roll the pork sausage meat into 16 small balls. Brown them in a frying pan with the remaining 10 g olive oil. Reserve 4 for the top and stir the rest into the tomato sauce by hand."
+    },
+    {
+      "text": "Rinse the mixing bowl. Add the milk, butter, flour, nutmeg and black pepper. Mix 10 sec / speed 5.",
+      "actions": [
+        {
+          "match": "10 sec / speed 5",
+          "time": 10,
+          "speed": "5"
+        }
+      ]
+    },
+    {
+      "text": "Cook the white sauce 10 min / 90°C / speed 4. If it does not coat a spoon, cook another 2 min / 90°C / speed 4.",
+      "actions": [
+        {
+          "match": "10 min / 90°C / speed 4",
+          "time": 600,
+          "speed": "4",
+          "temperature": 90
+        },
+        {
+          "match": "2 min / 90°C / speed 4",
+          "time": 120,
+          "speed": "4",
+          "temperature": 90
+        }
+      ]
+    },
+    {
+      "text": "Add half the tomato sauce and meatballs to the dish. Top with half the spinach and torn basil, a sprinkle of the grated cheese, a third of the white sauce, then half the pasta sheets. Repeat these layers. Cover the top pasta sheets completely with the remaining white sauce. Add the 4 reserved meatballs, torn mozzarella and remaining grated cheese."
+    },
+    {
+      "text": "Bake for 35–45 minutes at 170°C fan, until bubbling and golden and a knife slides through the pasta easily. Check that a meatball in the centre reaches 75°C for 30 seconds. Rest for 10 minutes before slicing."
+    }
+  ]
+}
