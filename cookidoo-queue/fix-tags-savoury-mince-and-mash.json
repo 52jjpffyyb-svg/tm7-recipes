@@ -1,0 +1,195 @@
+{
+  "name": "TM7 Savoury Mince & Mash with Rich Onion Gravy (Serves 3)",
+  "yield": {
+    "value": 3,
+    "unitText": "portion"
+  },
+  "prepTime": 600,
+  "totalTime": 2400,
+  "ingredients": [
+    "400 g beef mince (preferably 15% fat)",
+    "500 g ready-made mashed potato",
+    "150 g onion, peeled and quartered",
+    "100 g carrot, peeled and cut into chunks",
+    "1 garlic clove, peeled",
+    "100 g frozen peas",
+    "220 g low-salt beef stock",
+    "15 g tomato purée",
+    "10 g Worcestershire sauce",
+    "½ tsp dried thyme",
+    "10 g cornflour",
+    "20 g cold water, for the cornflour",
+    "10 g butter",
+    "1 tsp neutral oil, for frying",
+    "Ground black pepper, to taste",
+    "½ tsp Marmite (optional, for the adult portions)"
+  ],
+  "steps": [
+    {
+      "text": "Add 150 g onion, 100 g carrot and 1 garlic clove to the mixing bowl. Chop 5 sec / speed 5 and scrape down the sides.",
+      "actions": [
+        {
+          "match": "5 sec / speed 5",
+          "time": 5,
+          "speed": "5"
+        }
+      ],
+      "ingredientLinks": [
+        {
+          "match": "150 g onion",
+          "ingredientIndex": 2,
+          "amount": 150,
+          "unit": "g"
+        },
+        {
+          "match": "100 g carrot",
+          "ingredientIndex": 3,
+          "amount": 100,
+          "unit": "g"
+        },
+        {
+          "match": "1 garlic clove",
+          "ingredientIndex": 4
+        }
+      ]
+    },
+    {
+      "text": "Add 10 g butter and cook 7 min / 120°C / speed 1. Meanwhile, heat 1 tsp neutral oil in a wide frying pan. Brown 400 g beef mince in two batches, letting each batch colour before breaking it up into coarse crumbles. Spoon off excess fat if needed.",
+      "actions": [
+        {
+          "match": "7 min / 120°C / speed 1",
+          "time": 420,
+          "speed": "1",
+          "temperature": 120
+        }
+      ],
+      "ingredientLinks": [
+        {
+          "match": "10 g butter",
+          "ingredientIndex": 12,
+          "amount": 10,
+          "unit": "g"
+        },
+        {
+          "match": "1 tsp neutral oil",
+          "ingredientIndex": 13,
+          "amount": 1,
+          "unit": "tsp"
+        },
+        {
+          "match": "400 g beef mince",
+          "ingredientIndex": 0,
+          "amount": 400,
+          "unit": "g"
+        }
+      ]
+    },
+    {
+      "text": "Add 15 g tomato purée and ½ tsp dried thyme to the mixing bowl. Cook 2 min / 120°C / speed 1. Meanwhile, pour a splash of the measured beef stock (220 g total) into the frying pan and scrape up the browned bits.",
+      "actions": [
+        {
+          "match": "2 min / 120°C / speed 1",
+          "time": 120,
+          "speed": "1",
+          "temperature": 120
+        }
+      ],
+      "ingredientLinks": [
+        {
+          "match": "15 g tomato purée",
+          "ingredientIndex": 7,
+          "amount": 15,
+          "unit": "g"
+        },
+        {
+          "match": "½ tsp dried thyme",
+          "ingredientIndex": 9,
+          "amount": 0.5,
+          "unit": "tsp"
+        },
+        {
+          "match": "the measured beef stock (220 g total)",
+          "ingredientIndex": 6
+        }
+      ]
+    },
+    {
+      "text": "Add the browned mince, the liquid from the frying pan, the remaining beef stock, 10 g Worcestershire sauce and black pepper to the mixing bowl. Simmer 13 min / 100°C / reverse / speed 1.",
+      "actions": [
+        {
+          "match": "13 min / 100°C / reverse / speed 1",
+          "time": 780,
+          "speed": "1",
+          "temperature": 100,
+          "direction": "CCW"
+        }
+      ],
+      "ingredientLinks": [
+        {
+          "match": "remaining beef stock",
+          "ingredientIndex": 6
+        },
+        {
+          "match": "10 g Worcestershire sauce",
+          "ingredientIndex": 8,
+          "amount": 10,
+          "unit": "g"
+        },
+        {
+          "match": "black pepper",
+          "ingredientIndex": 14
+        }
+      ]
+    },
+    {
+      "text": "Stir 10 g cornflour and 20 g cold water together until smooth. Add the slurry and 100 g frozen peas to the mixing bowl. Cook 5 min / 100°C / reverse / speed 1 until the gravy is glossy and the peas and mince are cooked through. If the gravy is thicker than you like, stir in a splash of hot water.",
+      "actions": [
+        {
+          "match": "5 min / 100°C / reverse / speed 1",
+          "time": 300,
+          "speed": "1",
+          "temperature": 100,
+          "direction": "CCW"
+        }
+      ],
+      "ingredientLinks": [
+        {
+          "match": "10 g cornflour",
+          "ingredientIndex": 10,
+          "amount": 10,
+          "unit": "g"
+        },
+        {
+          "match": "20 g cold water",
+          "ingredientIndex": 11,
+          "amount": 20,
+          "unit": "g"
+        },
+        {
+          "match": "100 g frozen peas",
+          "ingredientIndex": 5,
+          "amount": 100,
+          "unit": "g"
+        }
+      ]
+    },
+    {
+      "text": "Heat 500 g ready-made mash according to the packet instructions. Spoon the mince and gravy over the mash. If using ½ tsp Marmite, dissolve it in a spoonful of hot gravy and stir it into the adult portions only.",
+      "ingredientLinks": [
+        {
+          "match": "500 g ready-made mash",
+          "ingredientIndex": 1,
+          "amount": 500,
+          "unit": "g"
+        },
+        {
+          "match": "½ tsp Marmite",
+          "ingredientIndex": 15,
+          "amount": 0.5,
+          "unit": "tsp"
+        }
+      ]
+    }
+  ],
+  "recipeId": "01M8YJMXDKWEC23HVFK6DNBA50"
+}
