@@ -1,0 +1,237 @@
+{
+  "name": "TM7 Creamy Chicken, Bacon & Leek Pasta Bake (Serves 4)",
+  "yield": {
+    "value": 4,
+    "unitText": "portion"
+  },
+  "prepTime": 720,
+  "totalTime": 2700,
+  "ingredients": [
+    "300 g dried penne or fusilli",
+    "450 g skinless chicken breast, cut into 2 cm chunks",
+    "125 g smoked bacon lardons",
+    "180 g leek, washed and thinly sliced",
+    "2 garlic cloves",
+    "10 g butter",
+    "200 g hot low-salt chicken stock",
+    "250 g whole milk",
+    "100 g double cream",
+    "20 g cornflour",
+    "30 g cold water",
+    "120 g mature cheddar, cubed and divided",
+    "½ tsp dried thyme",
+    "Black pepper, to taste",
+    "1 tsp Dijon mustard (optional)",
+    "Broccoli, to serve"
+  ],
+  "steps": [
+    {
+      "text": "Preheat the oven to 190°C fan. Grease a baking dish if needed. Keep the small TM7 lid cap fitted during all closed-lid cooking."
+    },
+    {
+      "text": "Put 120 g mature cheddar into the mixing bowl and grate 6 sec / speed 7. Transfer to a bowl and set aside.",
+      "actions": [
+        {
+          "match": "6 sec / speed 7",
+          "time": 6,
+          "speed": "7"
+        }
+      ],
+      "ingredientLinks": [
+        {
+          "match": "120 g mature cheddar",
+          "ingredientIndex": 11,
+          "amount": 120,
+          "unit": "g"
+        }
+      ]
+    },
+    {
+      "text": "Boil 300 g dried pasta on the hob for 2 minutes less than the packet says. Drain. You can do this while the sauce cooks.",
+      "ingredientLinks": [
+        {
+          "match": "300 g dried pasta",
+          "ingredientIndex": 0,
+          "amount": 300,
+          "unit": "g"
+        }
+      ]
+    },
+    {
+      "text": "Add 2 garlic cloves to the mixing bowl. Chop 4 sec / speed 7. Scrape down the sides.",
+      "actions": [
+        {
+          "match": "4 sec / speed 7",
+          "time": 4,
+          "speed": "7"
+        }
+      ],
+      "ingredientLinks": [
+        {
+          "match": "2 garlic cloves",
+          "ingredientIndex": 4
+        }
+      ]
+    },
+    {
+      "text": "Add 125 g smoked bacon lardons and 10 g butter. Cook 5 min / 120°C / reverse / speed 1.",
+      "actions": [
+        {
+          "match": "5 min / 120°C / reverse / speed 1",
+          "time": 300,
+          "speed": "1",
+          "temperature": 120,
+          "direction": "CCW"
+        }
+      ],
+      "ingredientLinks": [
+        {
+          "match": "125 g smoked bacon lardons",
+          "ingredientIndex": 2,
+          "amount": 125,
+          "unit": "g"
+        },
+        {
+          "match": "10 g butter",
+          "ingredientIndex": 5,
+          "amount": 10,
+          "unit": "g"
+        }
+      ]
+    },
+    {
+      "text": "Add 180 g sliced leek and cook 5 min / 120°C / reverse / speed 1.",
+      "actions": [
+        {
+          "match": "5 min / 120°C / reverse / speed 1",
+          "time": 300,
+          "speed": "1",
+          "temperature": 120,
+          "direction": "CCW"
+        }
+      ],
+      "ingredientLinks": [
+        {
+          "match": "180 g sliced leek",
+          "ingredientIndex": 3,
+          "amount": 180,
+          "unit": "g"
+        }
+      ]
+    },
+    {
+      "text": "Add 450 g diced chicken breast, 200 g hot low-salt chicken stock, 250 g whole milk, ½ tsp dried thyme and black pepper to taste. Cook 15 min / 98°C / reverse / speed 1.",
+      "actions": [
+        {
+          "match": "15 min / 98°C / reverse / speed 1",
+          "time": 900,
+          "speed": "1",
+          "temperature": 98,
+          "direction": "CCW"
+        }
+      ],
+      "ingredientLinks": [
+        {
+          "match": "450 g diced chicken breast",
+          "ingredientIndex": 1,
+          "amount": 450,
+          "unit": "g"
+        },
+        {
+          "match": "200 g hot low-salt chicken stock",
+          "ingredientIndex": 6,
+          "amount": 200,
+          "unit": "g"
+        },
+        {
+          "match": "250 g whole milk",
+          "ingredientIndex": 7,
+          "amount": 250,
+          "unit": "g"
+        },
+        {
+          "match": "½ tsp dried thyme",
+          "ingredientIndex": 12,
+          "amount": 0.5,
+          "unit": "tsp"
+        },
+        {
+          "match": "black pepper",
+          "ingredientIndex": 13
+        }
+      ]
+    },
+    {
+      "text": "In a cup, stir 20 g cornflour into 30 g cold water until smooth. Stir the slurry again just before adding.",
+      "ingredientLinks": [
+        {
+          "match": "20 g cornflour",
+          "ingredientIndex": 9,
+          "amount": 20,
+          "unit": "g"
+        },
+        {
+          "match": "30 g cold water",
+          "ingredientIndex": 10,
+          "amount": 30,
+          "unit": "g"
+        }
+      ]
+    },
+    {
+      "text": "Add the slurry, 100 g double cream and 1 tsp Dijon mustard if using. Cook 4 min / 98°C / reverse / speed 1. Use a clean probe to check the thickest chicken pieces reach 75°C for 30 seconds. If needed, cook another 2–3 minutes at the same settings and check again.",
+      "actions": [
+        {
+          "match": "4 min / 98°C / reverse / speed 1",
+          "time": 240,
+          "speed": "1",
+          "temperature": 98,
+          "direction": "CCW"
+        }
+      ],
+      "ingredientLinks": [
+        {
+          "match": "100 g double cream",
+          "ingredientIndex": 8,
+          "amount": 100,
+          "unit": "g"
+        },
+        {
+          "match": "1 tsp Dijon mustard",
+          "ingredientIndex": 14,
+          "amount": 1,
+          "unit": "tsp"
+        }
+      ]
+    },
+    {
+      "text": "Stir 60 g grated cheddar into the sauce. Pour over the drained pasta in the baking dish and mix. Scatter the remaining 60 g cheddar over the top.",
+      "ingredientLinks": [
+        {
+          "match": "60 g grated cheddar",
+          "ingredientIndex": 11,
+          "amount": 60,
+          "unit": "g"
+        },
+        {
+          "match": "remaining 60 g cheddar",
+          "ingredientIndex": 11,
+          "amount": 60,
+          "unit": "g"
+        }
+      ]
+    },
+    {
+      "text": "Bake in the oven for 12–15 minutes until bubbling and golden. Serve with broccoli.",
+      "ingredientLinks": [
+        {
+          "match": "broccoli",
+          "ingredientIndex": 15
+        }
+      ]
+    },
+    {
+      "text": "For staggered dinners, cool and refrigerate the later portions within 2 hours. Reheat only once, until steaming hot all the way through."
+    }
+  ]
+}
