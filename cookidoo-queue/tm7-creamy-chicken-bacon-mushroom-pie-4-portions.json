@@ -1,0 +1,215 @@
+{
+  "name": "TM7 Creamy Chicken, Bacon & Mushroom Pie (Serves 4)",
+  "yield": {
+    "value": 4,
+    "unitText": "portion"
+  },
+  "prepTime": 900,
+  "totalTime": 6000,
+  "ingredients": [
+    "600 g skinless chicken breast, cut into 2 cm pieces",
+    "150 g smoked bacon lardons",
+    "180 g chestnut mushrooms, thickly sliced",
+    "1 onion, quartered (about 150 g)",
+    "2 garlic cloves",
+    "20 g butter",
+    "35 g plain flour",
+    "200 g low-salt chicken stock",
+    "80 g double cream",
+    "1 tsp Dijon mustard",
+    "½ tsp dried thyme",
+    "Black pepper, to taste",
+    "1 sheet ready-rolled shortcrust pastry",
+    "1 sheet ready-rolled puff pastry",
+    "1 egg, beaten"
+  ],
+  "steps": [
+    {
+      "text": "Preheat the oven to 190°C fan. Line a 22 cm metal pie tin with 1 sheet ready-rolled shortcrust pastry. Prick the base, line with baking paper and baking beans, and blind-bake for 15 minutes. Remove the paper and beans and bake for 5 minutes more. Do this while the filling cooks. Keep the small TM7 lid cap fitted during closed-lid cooking.",
+      "ingredientLinks": [
+        {
+          "match": "1 sheet ready-rolled shortcrust pastry",
+          "ingredientIndex": 12
+        }
+      ]
+    },
+    {
+      "text": "Put 1 quartered onion and 2 garlic cloves into the mixing bowl. Chop 5 sec / speed 5, then scrape down.",
+      "ingredientLinks": [
+        {
+          "match": "1 quartered onion",
+          "ingredientIndex": 3
+        },
+        {
+          "match": "2 garlic cloves",
+          "ingredientIndex": 4
+        }
+      ],
+      "actions": [
+        {
+          "match": "5 sec / speed 5",
+          "time": 5,
+          "speed": "5"
+        }
+      ]
+    },
+    {
+      "text": "Add 20 g butter and 150 g smoked bacon lardons. Cook 7 min / 120°C / reverse / speed 1.",
+      "ingredientLinks": [
+        {
+          "match": "20 g butter",
+          "ingredientIndex": 5,
+          "amount": 20,
+          "unit": "g"
+        },
+        {
+          "match": "150 g smoked bacon lardons",
+          "ingredientIndex": 1,
+          "amount": 150,
+          "unit": "g"
+        }
+      ],
+      "actions": [
+        {
+          "match": "7 min / 120°C / reverse / speed 1",
+          "time": 420,
+          "speed": "1",
+          "temperature": 120,
+          "direction": "CCW"
+        }
+      ]
+    },
+    {
+      "text": "Add 180 g sliced chestnut mushrooms. Cook 6 min / 120°C / reverse / speed 1.",
+      "ingredientLinks": [
+        {
+          "match": "180 g sliced chestnut mushrooms",
+          "ingredientIndex": 2,
+          "amount": 180,
+          "unit": "g"
+        }
+      ],
+      "actions": [
+        {
+          "match": "6 min / 120°C / reverse / speed 1",
+          "time": 360,
+          "speed": "1",
+          "temperature": 120,
+          "direction": "CCW"
+        }
+      ]
+    },
+    {
+      "text": "Add 35 g plain flour. Cook 2 min / 100°C / reverse / speed 1.",
+      "ingredientLinks": [
+        {
+          "match": "35 g plain flour",
+          "ingredientIndex": 6,
+          "amount": 35,
+          "unit": "g"
+        }
+      ],
+      "actions": [
+        {
+          "match": "2 min / 100°C / reverse / speed 1",
+          "time": 120,
+          "speed": "1",
+          "temperature": 100,
+          "direction": "CCW"
+        }
+      ]
+    },
+    {
+      "text": "Stir in 200 g low-salt chicken stock, 1 tsp Dijon mustard and ½ tsp dried thyme using the spatula. Cook 4 min / 100°C / reverse / speed 1.",
+      "ingredientLinks": [
+        {
+          "match": "200 g low-salt chicken stock",
+          "ingredientIndex": 7,
+          "amount": 200,
+          "unit": "g"
+        },
+        {
+          "match": "1 tsp Dijon mustard",
+          "ingredientIndex": 9,
+          "amount": 1,
+          "unit": "tsp"
+        },
+        {
+          "match": "½ tsp dried thyme",
+          "ingredientIndex": 10,
+          "amount": 0.5,
+          "unit": "tsp"
+        }
+      ],
+      "actions": [
+        {
+          "match": "4 min / 100°C / reverse / speed 1",
+          "time": 240,
+          "speed": "1",
+          "temperature": 100,
+          "direction": "CCW"
+        }
+      ]
+    },
+    {
+      "text": "Add 600 g diced chicken breast (2 cm pieces). Cook 12 min / 100°C / reverse / spoon speed.",
+      "ingredientLinks": [
+        {
+          "match": "600 g diced chicken breast",
+          "ingredientIndex": 0,
+          "amount": 600,
+          "unit": "g"
+        }
+      ],
+      "actions": [
+        {
+          "match": "12 min / 100°C / reverse / spoon speed",
+          "time": 720,
+          "speed": 0.5,
+          "temperature": 100,
+          "direction": "CCW"
+        }
+      ]
+    },
+    {
+      "text": "Add 80 g double cream and black pepper to taste. Cook 2 min / 100°C / reverse / spoon speed. With a clean probe, check the thickest chicken pieces reach 75°C for 30 seconds. If needed, cook another 2–3 minutes at the same settings and check again. The sauce should coat a spoon.",
+      "ingredientLinks": [
+        {
+          "match": "80 g double cream",
+          "ingredientIndex": 8,
+          "amount": 80,
+          "unit": "g"
+        },
+        {
+          "match": "black pepper",
+          "ingredientIndex": 11
+        }
+      ],
+      "actions": [
+        {
+          "match": "2 min / 100°C / reverse / spoon speed",
+          "time": 120,
+          "speed": 0.5,
+          "temperature": 100,
+          "direction": "CCW"
+        }
+      ]
+    },
+    {
+      "text": "Transfer the filling to a shallow bowl and let it cool for about 15 minutes, then spoon it into the baked pastry shell. Cover with 1 sheet ready-rolled puff pastry, seal the edges and cut a steam slit. Brush with 1 beaten egg.",
+      "ingredientLinks": [
+        {
+          "match": "1 sheet ready-rolled puff pastry",
+          "ingredientIndex": 13
+        },
+        {
+          "match": "1 beaten egg",
+          "ingredientIndex": 14
+        }
+      ]
+    },
+    {
+      "text": "Bake for 25–30 minutes at 190°C fan until the pastry is deep golden and the filling is piping hot. Rest for 5 minutes before slicing. Serve with mash and peas if you like."
+    }
+  ]
+}
