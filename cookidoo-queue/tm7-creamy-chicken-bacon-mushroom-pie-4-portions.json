@@ -1,16 +1,14 @@
 {
-  "name": "TM7 Creamy Chicken, Bacon & Mushroom Pie (Serves 4)",
+  "name": "TM7 Chicken, Bacon & Mushroom Pie",
   "yield": {
     "value": 4,
     "unitText": "portion"
   },
-  "prepTime": 900,
-  "totalTime": 6000,
   "ingredients": [
-    "600 g skinless chicken breast, cut into 2 cm pieces",
+    "600 g chicken breast",
     "150 g smoked bacon lardons",
-    "180 g chestnut mushrooms, thickly sliced",
-    "1 onion, quartered (about 150 g)",
+    "180 g chestnut mushrooms",
+    "1 onion",
     "2 garlic cloves",
     "20 g butter",
     "35 g plain flour",
@@ -19,9 +17,9 @@
     "1 tsp Dijon mustard",
     "½ tsp dried thyme",
     "Black pepper, to taste",
-    "1 sheet ready-rolled shortcrust pastry",
-    "1 sheet ready-rolled puff pastry",
-    "1 egg, beaten"
+    "1 sheet shortcrust pastry",
+    "1 sheet puff pastry",
+    "1 egg"
   ],
   "steps": [
     {
@@ -211,5 +209,6 @@
     {
       "text": "Bake for 25–30 minutes at 190°C fan until the pastry is deep golden and the filling is piping hot. Rest for 5 minutes before slicing. Serve with mash and peas if you like."
     }
-  ]
+  ],
+  "recipeId": "01MAA5P9QNT5PPHWP7BSV4V82V"
 }
